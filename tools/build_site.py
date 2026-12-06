@@ -97,11 +97,17 @@ def page(lang):
         for i, s in enumerate(c["how"]["steps"])
     )
     spec = "".join(f'<div class="row"><dt>{dt}</dt><dd>{dd}</dd></div>' for dt, dd in c["details"]["spec"])
+    def cell(v):
+        if v == "✓":
+            return f'<td class="yes"><span aria-hidden="true">✓</span><span class="sr-only">{c["plans"]["yes"]}</span></td>'
+        if v == "—":
+            return f'<td class="no"><span aria-hidden="true">—</span><span class="sr-only">{c["plans"]["no"]}</span></td>'
+        if v.startswith("✓ "):
+            return f'<td class="yes"><span class="ck" aria-hidden="true">✓ </span>{v[2:]}</td>'
+        return f"<td>{v}</td>"
+
     rows = "".join(
-        f'<tr><th scope="row">{r[0]}</th>'
-        + "".join(f'<td class="{"yes" if v.startswith("✓") else ("no" if v == "—" else "")}">{v}</td>' for v in r[1:])
-        + "</tr>"
-        for r in c["plans"]["rows"]
+        f'<tr><th scope="row">{r[0]}</th>' + "".join(cell(v) for v in r[1:]) + "</tr>" for r in c["plans"]["rows"]
     )
     privacy = "".join(f"<li><strong>{t}</strong>{d}</li>" for t, d in c["privacy"]["items"])
     faq = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in c["faq"]["items"])

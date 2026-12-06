@@ -75,6 +75,8 @@ CONTENT = {
             "caption": "What the free version and Pro include",
             "col0": "Feature",
             "free": "Free",
+            "yes": "Included",
+            "no": "Not included",
             "rows": [
                 ("Optimize and view plans on screen", "✓ Unlimited", "✓ Unlimited"),
                 ("Saved projects", "Up to 3", "✓ Unlimited"),
@@ -189,6 +191,8 @@ CONTENT = {
             "caption": "O que a versão grátis e o Pro incluem",
             "col0": "Recurso",
             "free": "Grátis",
+            "yes": "Incluído",
+            "no": "Não incluído",
             "rows": [
                 ("Otimizar e ver planos na tela", "✓ Ilimitado", "✓ Ilimitado"),
                 ("Projetos salvos", "Até 3", "✓ Ilimitados"),
@@ -303,6 +307,8 @@ CONTENT = {
             "caption": "Qué incluyen la versión gratis y Pro",
             "col0": "Función",
             "free": "Gratis",
+            "yes": "Incluido",
+            "no": "No incluido",
             "rows": [
                 ("Optimizar y ver planes en pantalla", "✓ Ilimitado", "✓ Ilimitado"),
                 ("Proyectos guardados", "Hasta 3", "✓ Ilimitados"),
@@ -418,6 +424,8 @@ CONTENT = {
             "caption": "Ce que comprennent la version gratuite et Pro",
             "col0": "Fonction",
             "free": "Gratuit",
+            "yes": "Inclus",
+            "no": "Non inclus",
             "rows": [
                 ("Optimiser et voir les plans à l’écran", "✓ Illimité", "✓ Illimité"),
                 ("Projets enregistrés", "Jusqu’à 3", "✓ Illimités"),
@@ -533,6 +541,8 @@ CONTENT = {
             "caption": "Was die kostenlose Version und Pro enthalten",
             "col0": "Funktion",
             "free": "Kostenlos",
+            "yes": "Enthalten",
+            "no": "Nicht enthalten",
             "rows": [
                 ("Pläne optimieren und auf dem Bildschirm ansehen", "✓ Unbegrenzt", "✓ Unbegrenzt"),
                 ("Gespeicherte Projekte", "Bis zu 3", "✓ Unbegrenzt"),

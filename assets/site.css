@@ -160,7 +160,8 @@ footer .legal{margin-top:14px;font-size:.82rem}
   section{padding-top:56px;padding-bottom:56px}
   .steps li{grid-template-columns:minmax(0,1fr) 112px}
   .spec .row{grid-template-columns:1fr;gap:4px}
-  .plans th,.plans td{padding:12px 12px;font-size:.95rem}
+  .plans th,.plans td{padding:12px 10px;font-size:.95rem}
+  .plans .ck{display:none}
   .badge img{height:58px}
   .badge.padded img{height:85px;margin:-13px -13px}
 }
