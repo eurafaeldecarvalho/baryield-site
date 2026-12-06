@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eurafaeldecarvalho.github.io/baryield-site/sitemap.xml
