@@ -15,7 +15,7 @@ from content import CONTENT, LANGS  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://eurafaeldecarvalho.github.io/baryield-site/"
 PKG = "br.com.baryield.app"
-EMAIL = "rafaeldecarvalho.ps@gmail.com"
+EMAIL = "baryield@gmail.com"
 REFERRER = "utm_source%3Dbaryield-site%26utm_medium%3Dlanding"
 LASTMOD = "2026-12-06"
 BAR = [(24, "p1"), (24, "p1"), (20, "p2"), (20, "p2"), (11.6, "p3"), (9, "p4"), (9, "p4")]
