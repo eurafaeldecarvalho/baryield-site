@@ -6,7 +6,7 @@ Public landing page and privacy policy for the Android app **BarYield: Linear Cu
 - Localized: [/pt/](https://eurafaeldecarvalho.github.io/baryield-site/pt/) · [/es/](https://eurafaeldecarvalho.github.io/baryield-site/es/) · [/fr/](https://eurafaeldecarvalho.github.io/baryield-site/fr/) · [/de/](https://eurafaeldecarvalho.github.io/baryield-site/de/)
 - Privacy policy (this exact URL is registered in Google Play, do not move or rename it): https://eurafaeldecarvalho.github.io/baryield-site/privacy.html
 - Google Play: https://play.google.com/store/apps/details?id=br.com.baryield.app
-- Contact: rafaeldecarvalho.ps@gmail.com
+- Contact: baryield@gmail.com
 
 Static HTML/CSS, no JavaScript, no web fonts, no analytics, no backend, no secrets.
 

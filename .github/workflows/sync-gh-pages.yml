@@ -13,4 +13,4 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - run: git push --force origin HEAD:gh-pages
+      - run: git push origin HEAD:gh-pages
